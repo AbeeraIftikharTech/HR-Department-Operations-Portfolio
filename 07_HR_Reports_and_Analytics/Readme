@@ -1,1 +1,30 @@
 
+# HR Reports and Analytics
+
+This section demonstrates how HR information can be organized, analyzed, and presented to support workforce monitoring and management decision-making.
+
+It focuses on practical reporting tools and basic workforce analytics.
+
+### Files Included
+
+| File | Purpose |
+|---|---|
+| `Monthly_HR_Report.xlsx` | Provides a structured format for monthly HR updates, workforce changes, activities, and priorities. |
+| `Workforce_Analytics.xlsx` | Organizes workforce information and summarizes employee distribution across departments and categories. |
+| `HR_Dashboard.xlsx` | Presents key HR indicators and workforce summaries through KPI cards and charts. |
+
+### Key Functions
+
+- Workforce analysis
+- Headcount monitoring
+- Employment-type distribution
+- Department-wise workforce reporting
+- Monthly HR reporting
+- HR dashboard development
+- Data-supported reporting
+
+### Objective
+
+To demonstrate the use of spreadsheet-based reporting and analytics for turning organized HR records into meaningful workforce information.
+
+**Note:** Dashboard figures and sample records are illustrative. Only synthetic or appropriately aggregated information should be included in a public portfolio.
