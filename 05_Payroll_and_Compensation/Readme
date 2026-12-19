@@ -1,1 +1,28 @@
 
+# Payroll and Compensation
+
+This section demonstrates basic HR compensation administration and payroll recordkeeping through structured Excel workbooks and a supporting compensation framework.
+
+### Files Included
+
+| File | Purpose |
+|---|---|
+| `Employee_Salary_Register.xlsx` | Maintains employee salary information, allowances, employment details, and effective dates. |
+| `Monthly_Payroll_Sheet.xlsx` | Supports monthly payroll preparation, earnings, deductions, and net-pay calculations. |
+| `Compensation_Structure.docx` | Documents the proposed compensation framework, pay components, and administrative principles. |
+
+### Key Functions
+
+- Employee salary record management
+- Gross salary calculation
+- Allowance documentation
+- Monthly payroll preparation
+- Deduction tracking
+- Net salary calculation
+- Payroll review and payment monitoring
+
+### Objective
+
+To demonstrate an organized approach to compensation documentation and payroll administration, with clear separation between HR records and financial approval responsibilities.
+
+**Note:** These are blank portfolio templates. Salary and payroll information is confidential. Tax rates and statutory deductions must be verified against current applicable requirements before use.
